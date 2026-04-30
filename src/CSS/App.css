@@ -1,0 +1,46 @@
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #f4f4f4;
+  font-weight: bold;
+}
+
+.show {
+  display: table-row;
+}
+
+.hide {
+  display: none;
+}
+
+.pag span {
+  padding: 10px;
+}
+
+.pag span.active {
+    color: #007bff;
+    font-weight: bold;
+}
+
+.pag span:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+.container {
+  display: flex;
+}
+
+.sort {
+  padding-left: 80px;
+}
